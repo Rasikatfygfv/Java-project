@@ -1,0 +1,6 @@
+{
+  "name": "JobShield — Fake Job & Recruitment Scam Detection Portal",
+  "description": "Web portal for analyzing suspicious job postings using a transparent 12-rule weighted detection engine, company verification directory, community reporting, and downloadable PDF risk reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
